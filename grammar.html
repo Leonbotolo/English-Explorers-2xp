@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Titre de la page</title>
+     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .modal {
+      display: flex;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+    }
+    input, button {
+      margin: 5px 0;
+      width: 90%;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body><div class="modal" id="inscriptionModal">
+    <div class="modal-content"><h1>Choisissez un niveau</h1><form id="signupForm"><ol>
+  <div style="display:flex;flex-direction:line;align-items:line;">  <li for="l1"> learn <strong>A1</strong> lessons</li><input id="l1" type="radio" onclick="window.location.href='A1.html'"></div>
+    <div style="display:flex;flex-direction:line;align-items:line;">  <li for="l2">learn <strong>A2</strong> lessons</li>   <input type="radio" id="l2" onclick="window.location.href='A2.html'"></div>
+    <div style="display:flex;flex-direction:line;align-items:line;">  <li for="l3">learn <strong >B1</strong> lessons</li> <input type="radio" id="l3" onclick="window.location.href='B1.html'"></div>
+   <div style="display:flex;flex-direction:line;align-items:line;">   <li for="l4">Learn <strong>B2</strong> lessons</li><input  onclick="window.location.href='B2.html'" type="radio" id="l4"></div>
+    <div style="display:flex;flex-direction:line;align-items:line;">  <li for="l5">learn <strong>C1</strong> lessons</li> <input type="radio" id="l5" onclick="window.location.href='C1.html'"> </div>
+    <div style="display:flex;flex-direction:line;align-items:line;">  <li>learn <strong>C2</strong> lessons</li> <input type="radio" id="l6" onclick="window.location.href='C2.html'"></div>
+</ol></form></div></div>  <div id="homepage" style="display:none;">
+   <br><br><br><br><br><br> <main style="display:flex;flex-direction:column;align-items:center;"><div style="border:1px solid yellow; background-color:yellow;width:80%;border-radius :10px;"><h1 style="color:blue;text-align:center;">English lessons for B2✅⬇️</h1></div><br><br><br><br><div class="w3-card-4 w3-border" style="width:90%;border-radius:10px;">B2 – Grammaire Anglaise Détaillée
+<br><br>
+<h2>Leçon 1 — Present perfect vs present perfect continuous</h2>
+<br><br><div style="font-size:20px;">
+<strong>Explication </strong>:
+<br><br>
+Present perfect simple : pour parler d’une action passée ayant un lien avec le présent.
+<br><br>
+Present perfect continuous : pour une action qui a commencé dans le passé et qui continue ou a des effets visibles dans le présent.
+
+<br><br>
+<strong>Exemples </strong>:
+<br><br>
+I have lived here for 10 years. → J’habite ici depuis 10 ans.
+<br><br>
+I have been living here for 10 years. → Ça fait 10 ans que je vis ici.
+
+<br><br>
+<strong>Erreurs fréquentes </strong>: Utiliser le présent perfect simple quand la durée ou l’action continue est importante.
+<br><br>
+<strong>Mini-exercice </strong>: Complète : She (work) at this company for 3 years.</div>
+</div><br><br><br><br><br><br>
+<div class="w3-card-4 w3-border" style="width:90%;border-radius:10px;">
+  <h2> Leçon 2 — Past perfect simple et continu</h2>
+<div style="font-size:20px;">
+Explication :
+<br><br>
+Past perfect simple : une action terminée avant une autre action passée.
+<br><br>
+Past perfect continuous : une action qui était en cours avant une autre action passée.
+<br><br>
+
+Exemples :
+<br><br>
+I had eaten before they arrived. → J’avais mangé avant qu’ils n’arrivent.
+<br><br>
+I had been working all day before I met her. → J’avais travaillé toute la journée avant de la rencontrer.
+
+<br><br>
+Erreurs fréquentes : Utiliser le past perfect simple quand l’action était encore en cours dans le passé.
+<br><br>
+Mini-exercice : Complète : He (study) when the teacher came.
+</div>
+</div><br><br><br><br><br><br>
+<div class="w3-card-4 w3-border" style="width:90%;border-radius:10px;"><h3>Leçon 3 — Future perfect continuous</h3>
+<br><br><div style="font-size:20px;">
+Explication :
+<br><br>
+Le future perfect continuous décrit une action en cours dans le futur jusqu’à un moment donné.
+<br><br>
+
+Exemples :
+<br><br>
+By next year, I will have been working here for 5 years. → D’ici l’année prochaine, je travaillerai ici depuis 5 ans.
+<br><br>
+
+Erreurs fréquentes : Ne pas utiliser la forme continue quand il est question d’une action en cours dans le futur.
+</div>
+</div>
+
+
+</main>
+<br><br><br><br><br><br></div>
+
+<script>
+        const form = document.getElementById("signupForm");
+    const modal = document.getElementById("inscriptionModal");
+    const homepage = document.getElementById("homepage");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      // Normalement ici on envoie les infos vers ton serveur
+      alert("Inscription réussie !");
+      
+      // Après inscription, on cache le formulaire et on montre la page d’accueil
+      modal.style.display = "none";
+      homepage.style.display = "block";
+    });
+</script></body>
+</html>
